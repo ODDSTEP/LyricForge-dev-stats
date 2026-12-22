@@ -1,0 +1,44 @@
+[
+  {
+    "version": "0.4.1",
+    "versionCode": 6,
+    "date": "2026-12-20 17:27",
+    "note": "首次开源"
+  },
+  {
+    "version": "0.4.5",
+    "versionCode": 10,
+    "date": "2026-12-21 23:48",
+    "note": "崩溃定位版（崩溃报告写公共下载目录）"
+  },
+  {
+    "version": "0.4.6",
+    "versionCode": 11,
+    "date": "2026-12-22 00:08",
+    "note": "修复启动闪退（XML bitmap drawable 改经 Drawable 绘制）"
+  },
+  {
+    "version": "0.4.7",
+    "versionCode": 12,
+    "date": "2026-12-22 07:23",
+    "note": "状态栏避让、列表规格、unknown 元数据兜底"
+  },
+  {
+    "version": "0.4.8",
+    "versionCode": 13,
+    "date": "2026-12-22 07:47",
+    "note": "修复编辑器空白，列表白底与分组条"
+  },
+  {
+    "version": "0.4.9",
+    "versionCode": 14,
+    "date": "2026-12-22 18:13",
+    "note": "按 SmartisanMusic-Revived 原版规格逐项对齐（阴影/搜索/列表/卡片）"
+  },
+  {
+    "version": "0.5.0",
+    "versionCode": 15,
+    "date": "2026-12-22 19:25",
+    "note": "摊开的歌词手稿本图标、卡片与工具卡间距终稿"
+  }
+]
