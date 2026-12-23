@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-22 19:25",
+  "updated": "2026-12-23 09:57",
   "source": "LyricForge 仓库 git 历史 + Kotlin 源码 + 交付版本 + 本机开发会话记录（由 scripts/gen_stats.py 生成，可复现）",
   "project": "歌词工坊 LyricForge",
   "repo": "https://github.com/ODDSTEP/LyricForge",
@@ -8,7 +8,7 @@
   "page": "https://oddstep.github.io/LyricForge-dev-stats/",
   "started_at": "2026-12-19 22:21",
   "last_version": "0.5.0",
-  "days": 2.9,
+  "days": 3.5,
   "active_days": 4,
   "active_dates": [
     "2026-12-19",
@@ -96,6 +96,6 @@
     "tool_calls": "开发会话中项目开始后的工具调用（function_call）次数",
     "commits": "LyricForge 仓库全部提交数（3 次）",
     "tests": "app/src/test 下 @Test 数量（9 个）",
-    "note": "数字来自可复现静态统计，不估算、不冒充真机验证；每次同步 LyricForge 后重新运行 scripts/gen_stats.py 即可更新。"
+    "note": "数字来自可复现静态统计，不估算、不冒充真机验证；每次同步 LyricForge 后重新运行 scripts/gen_stats.py 即可更新。 本次未传 --session，会话类指标沿用上次快照。"
   }
 }
