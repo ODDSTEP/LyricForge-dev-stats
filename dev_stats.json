@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-25 10:11",
+  "updated": "2026-12-26 10:02",
   "source": "LyricForge 仓库 git 历史 + Kotlin 源码 + 交付版本 + 本机开发会话记录（由 scripts/gen_stats.py 生成，可复现）",
   "project": "歌词工坊 LyricForge",
   "repo": "https://github.com/ODDSTEP/LyricForge",
@@ -8,7 +8,7 @@
   "page": "https://oddstep.github.io/LyricForge-dev-stats/",
   "started_at": "2026-12-19 22:21",
   "last_version": "0.5.0",
-  "days": 5.5,
+  "days": 6.5,
   "active_days": 4,
   "active_dates": [
     "2026-12-19",
