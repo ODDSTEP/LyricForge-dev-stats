@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "updated": "2027-01-01 10:28",
+  "updated": "2027-01-02 00:29",
   "source": "LyricForge 仓库 git 历史 + Kotlin 源码 + 交付版本 + 本机开发会话记录（由 scripts/gen_stats.py 生成，可复现）",
   "project": "歌词工坊 LyricForge",
   "repo": "https://github.com/ODDSTEP/LyricForge",
   "stats_repo": "https://github.com/ODDSTEP/LyricForge-dev-stats",
   "page": "https://oddstep.github.io/LyricForge-dev-stats/",
   "started_at": "2026-12-19 22:21",
-  "last_version": "0.5.0",
-  "days": 12.5,
+  "last_version": "0.5.1",
+  "days": 13.1,
   "active_days": 4,
   "active_dates": [
     "2026-12-19",
@@ -16,27 +16,27 @@
     "2026-12-21",
     "2026-12-22"
   ],
-  "code_lines": "3,415",
-  "versions": 7,
+  "code_lines": "4,012",
+  "versions": 8,
   "feedback": "27",
   "tool_calls": "1,023",
   "chars": "93240",
   "extra": [
     {
       "label": "次代码提交",
-      "value": "7"
+      "value": "8"
     },
     {
       "label": "个源文件",
-      "value": "18"
+      "value": "21"
     },
     {
       "label": "个单元测试",
-      "value": "9"
+      "value": "13"
     },
     {
       "label": "个资源文件",
-      "value": "33"
+      "value": "45"
     },
     {
       "label": "万字交流",
@@ -85,17 +85,23 @@
       "versionCode": 15,
       "date": "2026-12-22 19:25",
       "note": "摊开的歌词手稿本图标、卡片与工具卡间距终稿"
+    },
+    {
+      "version": "0.5.1",
+      "versionCode": 16,
+      "date": "2027-01-02 00:25",
+      "note": "嵌入写回前自动备份原文件（设置页可关闭）+ 修复无标签歌曲写回静默失效"
     }
   ],
   "caliber": {
     "days": "首次需求沟通 2026-12-19 22:21 至本文件 updated 时刻",
     "active_days": "有用户真实发言的自然日数（12-19 / 12-20 / 12-21 / 12-22）",
-    "code_lines": "app/src/main/java 下 .kt 源文件实测行数（wc -l 口径，不含资源与脚本；当前 18 个文件 3,415 行；测试另有 2 个文件 117 行）",
-    "versions": "交付版本数量（v0.4.1 → v0.5.0，共 7 个；最新 versionCode 15），来源 releases.json + git 版本号 + 交付包",
+    "code_lines": "app/src/main/java 下 .kt 源文件实测行数（wc -l 口径，不含资源与脚本；当前 21 个文件 4,012 行；测试另有 3 个文件 217 行）",
+    "versions": "交付版本数量（v0.4.1 → v0.5.1，共 8 个；最新 versionCode 16），来源 releases.json + git 版本号 + 交付包",
     "feedback": "开发会话中项目期间用户真实发言条数（已剔除系统注入、任务通知、会话摘要，按前 120 字去重）",
     "tool_calls": "开发会话中项目开始后的工具调用（function_call）次数",
-    "commits": "LyricForge 仓库全部提交数（7 次）",
-    "tests": "app/src/test 下 @Test 数量（9 个）",
+    "commits": "LyricForge 仓库全部提交数（8 次）",
+    "tests": "app/src/test 下 @Test 数量（13 个）",
     "note": "数字来自可复现静态统计，不估算、不冒充真机验证；每次同步 LyricForge 后重新运行 scripts/gen_stats.py 即可更新。 本次未传 --session，会话类指标沿用上次快照。"
   }
 }
